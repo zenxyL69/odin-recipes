@@ -1,0 +1,23 @@
+ul {
+  font-family: sans-serif;
+  list-style: none;
+}
+
+li{
+    margin: 3em;
+}
+
+.new_links a {
+  background-color: rgb(165, 23, 158);
+  color: white;
+  text-decoration: none;
+  padding: 1em 2em;
+  border: 5px;
+  border: black;
+}
+
+.new_links a:hover {
+  background-color: rgb(107, 15, 110);
+  color: blanchedalmond;
+}
+
